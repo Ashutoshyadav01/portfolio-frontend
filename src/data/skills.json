@@ -8,6 +8,10 @@
     "imageSrc": "skills/css.png"
   },
   {
+    "title": "Javascript",
+    "imageSrc": "skills/JavaScript.png"
+  },
+  {
     "title": "React",
     "imageSrc": "skills/react.png"
   },
@@ -20,11 +24,7 @@
     "imageSrc": "skills/graphql.png"
   },
   {
-    "title": "MongoDB",
-    "imageSrc": "skills/mongodb.png"
-  },
-  {
-    "title": "Figma",
-    "imageSrc": "skills/figma.png"
+    "title": "SQL",
+    "imageSrc": "skills/Sql.jpeg"
   }
 ]
